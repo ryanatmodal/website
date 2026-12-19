@@ -1,7 +1,9 @@
 /* Layout polish. Loaded last so it wins over the earlier stylesheets. */
 
 /* All screens */
-.plain-wide iframe { width: 100%; max-width: 800px; height: auto; aspect-ratio: 16 / 9; }
+/* Responsive 16:9 video, centered. Uses the padding trick so it also works in older Safari. */
+.video-frame { position: relative; width: 100%; max-width: 800px; height: 0; padding-bottom: min(56.25%, 450px); margin: 0 auto; }
+.video-frame iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
 .error-404 { padding-top: calc(8rem + var(--announcement-height, 0px)); }
 .modal-changes { margin: 1.5rem 0 0.5rem; }
 .stats > .no-ul { display: flex; }
@@ -89,4 +91,28 @@
 }
 @media (max-width: 340px) {
     .btn-primary, .btn-secondary, .product-features .small-btn { font-size: 0.8125rem; gap: 0.35rem; padding-left: 0.75rem; padding-right: 0.75rem; }
+}
+
+/* Use Cases on phones: compact side-by-side cards instead of tall stacked ones */
+@media (max-width: 768px) {
+    /* Hero highlight: a looser ring, centered on the word, so the stroke clears the letters */
+    .circled::after { width: 119%; height: 120%; top: 48%; transform: translate(-50%, -45%) rotate(-1deg); }
+
+    .features-grid { gap: 0.75rem !important; margin: 0 !important; }
+    .features-grid + .features-grid { margin-top: 0.75rem !important; }
+    .features-grid .feature-card {
+        display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); column-gap: 1rem; row-gap: 0.15rem;
+        align-items: center; text-align: left; padding: 1rem 1.1rem !important; margin: 0 !important;
+    }
+    .features-grid .feature-icon { grid-row: 1 / span 2; margin: 0 !important; width: 3.25rem; height: 3.25rem; }
+    .features-grid .feature-card h3 { margin: 0 !important; font-size: 1.1rem !important; line-height: 1.25; text-align: left; }
+    .features-grid .feature-card p { margin: 0 !important; font-size: 0.95rem !important; line-height: 1.4; text-align: left; }
+
+    /* Case studies: tags no longer touch; quote marks sit snug in the box corners */
+    .tags { gap: 0.5rem !important; }
+    .quote-box { padding: 3rem 1.25rem 3rem !important; }
+    .quote-box .quote { padding: 0 !important; }
+    .quote-box .attribution { padding: 0 0.5rem !important; }
+    .quote-box .top-left { width: 1.6rem !important; top: 1rem !important; left: 1.25rem !important; }
+    .quote-box .bottom-right { width: 1.6rem !important; bottom: 1rem !important; right: 1.25rem !important; }
 }
