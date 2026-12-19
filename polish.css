@@ -131,15 +131,15 @@
     .press-grid .small-btn { padding: 0.5rem 1rem !important; font-size: 0.95rem !important; }
 }
 
-/* Hero boxes (Fixed Route, Microtransit, Multimodal) on phones: about 35% smaller, same stacked layout */
+/* Hero boxes (Fixed Route, Microtransit, Multimodal) on phones: about 28% smaller than the original, same stacked layout */
 @media (max-width: 768px) {
-    .hero-content .comparison-grid .comparison-box { width: 65% !important; justify-self: center; padding: 0.85rem !important; }
-    .hero-content .comparison-box h3 { font-size: 1.05rem !important; margin-bottom: 0.75rem; }
+    .hero-content .comparison-grid .comparison-box { width: 71.5% !important; justify-self: center; padding: 0.85rem !important; }
+    .hero-content .comparison-box h3 { font-size: 1.2rem !important; margin-bottom: 0.75rem; }
     .hero-content .comparison-box img { margin-bottom: 0.75rem !important; }
     .hero-content .comparison-caption { font-size: 0.9rem; gap: 0.35rem; }
     .hero-content .icon-line { gap: 0.35rem; align-items: flex-start; text-align: left; }
     .hero-content .icon-check, .hero-content .icon-x { width: 16px; height: 16px; }
 }
 @media (min-width: 600px) and (max-width: 768px) {
-    .hero-content #multimodal-concept .comparison-box { width: calc((100% - 2rem) / 2 * 0.65) !important; }
+    .hero-content #multimodal-concept .comparison-box { width: calc((100% - 2rem) / 2 * 0.715) !important; }
 }
