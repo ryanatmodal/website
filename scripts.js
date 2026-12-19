@@ -50,21 +50,16 @@ fetch('Modular/story-box.html')
 
 /* Borger */
 function initHamburgerMenu() {
-    console.log('Initializing hamburger menu');
     
     const hamburger = document.querySelector('.hamburger');
     const navLinks = document.querySelector('.nav-links');
 
-    console.log('Hamburger:', hamburger);
-    console.log('Nav links:', navLinks);
 
     if (hamburger && navLinks) {
         hamburger.addEventListener('click', (e) => {
             e.stopPropagation();
-            console.log('Hamburger clicked');
             hamburger.classList.toggle('active');
             navLinks.classList.toggle('active');
-            console.log('Nav links classes:', navLinks.classList);
         });
 
         // Close menu when clicking outside
@@ -78,20 +73,16 @@ function initHamburgerMenu() {
 
     // Mobile dropdown toggle
     const dropdowns = document.querySelectorAll('.dropdown');
-    console.log('Found dropdowns:', dropdowns.length);
 
     dropdowns.forEach((dropdown, index) => {
         const toggle = dropdown.querySelector('a:first-child');
-        console.log(`Dropdown ${index} toggle:`, toggle);
         
         if (toggle) {
             toggle.addEventListener('click', (e) => {
-                console.log('Dropdown clicked, window width:', window.innerWidth);
                 // Only prevent default and toggle on mobile
                 if (window.innerWidth <= 1050) {
                     e.preventDefault();
                     e.stopPropagation();
-                    console.log('Toggling dropdown');
                     
                     // Close other dropdowns
                     dropdowns.forEach(d => {
@@ -101,7 +92,6 @@ function initHamburgerMenu() {
                     });
                     
                     dropdown.classList.toggle('active');
-                    console.log('Dropdown classes:', dropdown.classList);
                 }
             });
         }

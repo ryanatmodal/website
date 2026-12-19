@@ -116,3 +116,30 @@
     .quote-box .top-left { width: 1.6rem !important; top: 1rem !important; left: 1.25rem !important; }
     .quote-box .bottom-right { width: 1.6rem !important; bottom: 1rem !important; right: 1.25rem !important; }
 }
+
+/* Press page: cards reuse .comparison-box; this only lays them out and sizes the thumbnails */
+.press-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; max-width: 950px; margin: 2rem auto; }
+.press-grid .comparison-box { max-width: none; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.press-grid .comparison-box h3 { margin-bottom: 1rem; }
+.press-grid .comparison-box .small-btn { margin-top: auto; }
+.comparison-box img.press-thumb { width: 100%; max-width: 280px; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: #F4F7FA; border-radius: 8px; margin: 0 auto 1.25rem; }
+.comparison-box img.press-thumb-square { aspect-ratio: 1 / 1; object-fit: cover; object-position: top; }
+.press-grid-logos { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+@media (max-width: 768px) {
+    .press-grid, .press-grid-logos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .press-grid .comparison-box h3 { font-size: 1.05rem !important; }
+    .press-grid .small-btn { padding: 0.5rem 1rem !important; font-size: 0.95rem !important; }
+}
+
+/* Hero boxes (Fixed Route, Microtransit, Multimodal) on phones: about 35% smaller, same stacked layout */
+@media (max-width: 768px) {
+    .hero-content .comparison-grid .comparison-box { width: 65% !important; justify-self: center; padding: 0.85rem !important; }
+    .hero-content .comparison-box h3 { font-size: 1.05rem !important; margin-bottom: 0.75rem; }
+    .hero-content .comparison-box img { margin-bottom: 0.75rem !important; }
+    .hero-content .comparison-caption { font-size: 0.9rem; gap: 0.35rem; }
+    .hero-content .icon-line { gap: 0.35rem; align-items: flex-start; text-align: left; }
+    .hero-content .icon-check, .hero-content .icon-x { width: 16px; height: 16px; }
+}
+@media (min-width: 600px) and (max-width: 768px) {
+    .hero-content #multimodal-concept .comparison-box { width: calc((100% - 2rem) / 2 * 0.65) !important; }
+}

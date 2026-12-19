@@ -7,44 +7,68 @@
 
 <url>
   <loc>https://ridemodal.com/</loc>
-  <lastmod>2025-12-10T22:30:22+00:00</lastmod>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   <priority>1.00</priority>
 </url>
 <url>
-  <loc>https://ridemodal.com/contact</loc>
-  <lastmod>2025-12-10T22:30:22+00:00</lastmod>
+  <loc>https://ridemodal.com/product</loc>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://ridemodal.com/why-modal</loc>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://ridemodal.com/multimodal</loc>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://ridemodal.com/case-studies</loc>
-  <lastmod>2025-12-10T22:30:22+00:00</lastmod>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
   <loc>https://ridemodal.com/research</loc>
-  <lastmod>2025-12-10T22:30:22+00:00</lastmod>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://ridemodal.com/company</loc>
-  <lastmod>2025-12-10T22:30:22+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
   <loc>https://ridemodal.com/papers</loc>
-  <lastmod>2025-12-10T22:30:22+00:00</lastmod>
-  <priority>0.64</priority>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  <priority>0.60</priority>
 </url>
 <url>
-  <loc>https://ridemodal.com/why-modal</loc>
-  <lastmod>2025-12-10T22:30:22+00:00</lastmod>
-  <priority>0.51</priority>
+  <loc>https://ridemodal.com/company</loc>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
 </url>
 <url>
   <loc>https://ridemodal.com/careers</loc>
-  <lastmod>2025-12-10T22:30:22+00:00</lastmod>
-  <priority>0.51</priority>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  <priority>0.50</priority>
 </url>
-
+<url>
+  <loc>https://ridemodal.com/contact</loc>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://ridemodal.com/press/</loc>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  <priority>0.50</priority>
+</url>
+<url>
+  <loc>https://ridemodal.com/privacy</loc>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  <priority>0.30</priority>
+</url>
+<url>
+  <loc>https://ridemodal.com/terms-of-service</loc>
+  <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+  <priority>0.30</priority>
+</url>
 
 </urlset>
