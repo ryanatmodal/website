@@ -1,4 +1,4 @@
-const SHOW_ANNOUNCEMENT = false;
+const SHOW_ANNOUNCEMENT = true;
 
 fetch('Modular/header.html')
     .then(response => response.text())
@@ -24,9 +24,11 @@ function adjustForAnnouncement() {
             const barHeight = bar.offsetHeight;
             nav.style.top = barHeight + 'px';
             document.documentElement.style.setProperty('--announcement-height', barHeight + 'px');
+            document.documentElement.style.setProperty('--header-bottom', barHeight + nav.offsetHeight + 'px');
         } else {
             if (nav) nav.style.top = '0';
             document.documentElement.style.setProperty('--announcement-height', '0px');
+            if (nav) document.documentElement.style.setProperty('--header-bottom', nav.offsetHeight + 'px');
         }
     });
 }
@@ -35,6 +37,7 @@ fetch('Modular/footer.html')
         .then(response => response.text())
         .then(data => {
             document.getElementById('main-footer-placeholder').innerHTML = data;
+            document.getElementById('footer-year').textContent = new Date().getFullYear();
         })
         .catch(error => console.error('Error loading footer:', error));
 
@@ -44,24 +47,6 @@ fetch('Modular/story-box.html')
             document.getElementById('story-box-placeholder').innerHTML = data;
         })
         .catch(error => console.error('Error loading story box:', error));
-
-async function handleSubmit(event) {
-    event.preventDefault();
-
-    const form = event.target;
-    const data = new FormData(form);
-    const params = new URLSearchParams(data);
-
-    fetch("https://script.google.com/macros/s/AKfycbzKAeY6wHrEoZRfO5On7h0duI2meTHCOQVlzXQNrDAPOhBJBx40HL4MW5X-s4tG6hbv/exec", {
-        method: "POST",
-        body: params
-    }).catch(console.error);
-
-    const message = document.createElement("p");
-    message.textContent = "\nThank you! We'll get back to you within 24 hours.";
-    form.appendChild(message);
-    form.reset();
-}
 
 /* Borger */
 function initHamburgerMenu() {
@@ -103,7 +88,7 @@ function initHamburgerMenu() {
             toggle.addEventListener('click', (e) => {
                 console.log('Dropdown clicked, window width:', window.innerWidth);
                 // Only prevent default and toggle on mobile
-                if (window.innerWidth <= 768) {
+                if (window.innerWidth <= 1050) {
                     e.preventDefault();
                     e.stopPropagation();
                     console.log('Toggling dropdown');
@@ -124,7 +109,7 @@ function initHamburgerMenu() {
 
     // Close menu when window is resized to desktop
     window.addEventListener('resize', () => {
-        if (window.innerWidth > 768 && hamburger && navLinks) {
+        if (window.innerWidth > 1050 && hamburger && navLinks) {
             hamburger.classList.remove('active');
             navLinks.classList.remove('active');
             dropdowns.forEach(d => d.classList.remove('active'));

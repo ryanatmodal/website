@@ -109,100 +109,6 @@
         margin-bottom: 0 !important;
     }
 
-    /* Nav */
-    nav {
-        position: fixed;
-        top: 0;
-    }
-    
-    .nav-container {
-        padding: 1rem 2rem !important;
-    }
-    
-    .logo {
-        height: 30px !important;
-        padding: 0 !important;
-    }
-    
-    .hamburger {
-        display: flex;
-    }
-    
-    .nav-links {
-        position: fixed;
-        top: 0;
-        right: -100%;
-        height: 100vh;
-        width: 60%;
-        max-width: 300px;
-        background: white;
-        flex-direction: column;
-        gap: 0;
-        padding: 3rem 0 2rem;
-        box-shadow: -2px 0 10px rgba(0,0,0,0.1);
-        transition: right 0.3s ease;
-        align-items: flex-start;
-        overflow-y: auto;
-    }
-    
-    .nav-links.active {
-        right: 0;
-    }
-    
-    .nav-links > li {
-        width: 100%;
-        border-bottom: 1px solid rgba(0,0,0,0.05);
-    }
-    
-    .nav-links a {
-        display: block;
-        padding: 1rem 1.5rem;
-        width: 100%;
-    }
-    
-    .nav-links .cta-button {
-        margin: 1rem 1.5rem;
-        width: calc(100% - 3rem);
-        text-align: center;
-    }
-    
-    .dropdown-content {
-        position: static;
-        visibility: visible;
-        opacity: 1;
-        box-shadow: none;
-        margin: 0;
-        padding: 0;
-        background: rgba(0,0,0,0.02);
-        display: none;
-    }
-    
-    .dropdown.active .dropdown-content {
-        display: block;
-    }
-    
-    .dropdown-toggle::after {
-        content: '▼';
-        font-size: 0.8em;
-        margin-left: 0.5rem;
-    }
-    
-    .dropdown.active > a:first-child::after {
-        content: '▲';
-        margin-left: 0.5rem;
-    }
-    
-    .dropdown > a:first-child::after {
-        content: '▼';
-        font-size: 0.8em;
-        margin-left: 0.5rem;
-    }
-    
-    .dropdown-content a {
-        padding: 0.75rem 2rem 0.75rem 3rem;
-        font-size: 0.95em;
-    }
-
     .btn-primary,
     .btn-secondary {
         width: fit-content;
@@ -431,5 +337,98 @@
 
     .mv-result-desc {
         text-align: center !important;
+    }
+}
+
+/* Menu button: used until the full nav bar has room */
+@media (max-width: 1050px) {
+    /* Nav */
+    
+    .nav-container {
+        padding: 1rem 2rem !important;
+    }
+    
+    .logo {
+        height: 30px !important;
+        padding: 0 !important;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .nav-links {
+        position: fixed;
+        top: var(--header-bottom, 70px);
+        right: -100%;
+        height: calc(100dvh - var(--header-bottom, 70px));
+        width: 60%;
+        max-width: 300px;
+        background: white;
+        flex-direction: column;
+        gap: 0;
+        padding: 0 0 2rem;
+        box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+        transition: right 0.3s ease;
+        align-items: flex-start;
+        overflow-y: auto;
+    }
+    
+    .nav-links.active {
+        right: 0;
+    }
+    
+    .nav-links > li {
+        width: 100%;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    
+    .nav-links a {
+        display: block;
+        padding: 1rem 1.5rem;
+        width: 100%;
+    }
+    
+    .nav-links .cta-button {
+        margin: 1rem 1.5rem;
+        width: calc(100% - 3rem);
+        text-align: center;
+    }
+    
+    .dropdown-content {
+        position: static;
+        visibility: visible;
+        opacity: 1;
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+        background: rgba(0,0,0,0.02);
+        display: none;
+    }
+    
+    .dropdown.active .dropdown-content {
+        display: block;
+    }
+    
+    .dropdown-toggle::after {
+        content: '▼';
+        font-size: 0.8em;
+        margin-left: 0.5rem;
+    }
+    
+    .dropdown.active > a:first-child::after {
+        content: '▲';
+        margin-left: 0.5rem;
+    }
+    
+    .dropdown > a:first-child::after {
+        content: '▼';
+        font-size: 0.8em;
+        margin-left: 0.5rem;
+    }
+    
+    .dropdown-content a {
+        padding: 0.75rem 2rem 0.75rem 3rem;
+        font-size: 0.95em;
     }
 }

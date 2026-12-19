@@ -19,8 +19,10 @@
     --light-bg: #F8FAFB;
     --subtle-gray: #d9d9d9;
     --light-gray: rgba(255,255,255,0.7);
+    --white: #FFFFFF;
     --green: #0b7a25;
     --red: #E74C3C;
+    --ontra: #5531F6;
     --max-width: 1300px;
     --shadow-sm: 0 2px 8px rgba(0,0,0,0.04);
     --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
@@ -62,7 +64,7 @@ a:visited {
 }
 
 .announcement-bar {
-    background: var(--primary);
+    background: var(--ontra);
     text-align: center;
     padding: 0.9rem 1rem;
     font-size: 1rem;
@@ -73,9 +75,15 @@ a:visited {
 }
 
 .announcement-bar a {
-    color: var(--dark);
+    color: var(--white);
     text-decoration: none;
     font-weight: 600;
+}
+
+.announcement-bar .arrow {
+    filter: brightness(0) invert(1);
+    margin-left: 0.25em;
+    vertical-align: middle;
 }
 
 .announcement-bar a:hover {
